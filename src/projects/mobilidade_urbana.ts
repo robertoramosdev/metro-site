@@ -3,7 +3,7 @@ import { ProjetoEngenharia } from "./types";
 export const VLTProject: ProjetoEngenharia = {
   id: "prj_vlt_03",
   categoria: "MOBILIDADE_URBANA",
-  titulo: "VLT - Salvador",
+  titulo: "Veiculo Leve Sobre Trilhos(VLT) - Salvador",
   descricao:
     "Sistema de mobilidade urbana voltado ao transporte público de média capacidade, integrando diferentes regiões da cidade.",
   descricaoCompleta:
